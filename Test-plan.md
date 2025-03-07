@@ -323,6 +323,72 @@ Passed
 </td>
 </tr>
 
+<tr>
+<td>4</td>
+<td><b>PMFlat Random rotation - x-axis: full rotation</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem</li>
+<li> PMFlat (Percentage = 100), Random rotation: max rotation x-axis = 180, min rotation x-axis = -180</li>
+</ul>
+Test: Generate<br><br>
+Expected: Instances of MultiScatter are dropped on plane area.
+All instances' orientation (rotation) are rotated on the x-axis at any degree.
+</td>
+<td>
+All instances' orientation (rotation) are rotated on the x-axis at any degree.
+</td>
+<td>
+Passed
+</td>
+</tr>
+<tr>
+
+
+<td>5</td>
+<td><b>PMFlat Random rotation - z-axis: full rotation</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem</li>
+<li> PMFlat (Percentage = 100), Random rotation: max rotation z-axis = 180, min rotation z-axis = -180</li>
+</ul>
+Test: Generate<br><br>
+Expected: Instances of MultiScatter are dropped on plane area.
+All instances' orientation (rotation) are rotated on the z-axis at any degree.
+</td>
+<td>
+All instances' orientation (rotation) are rotated on the z-axis at any degree.
+</td>
+<td>
+Passed
+</td>
+</tr>
+
+
+<td>6</td>
+<td><b>PMFlat Random rotation - full rotation</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem</li>
+<li> PMFlat (Percentage = 100), Random rotation: max rotation = 180, min rotation = -180 all axes</li>
+</ul>
+Test: Generate<br><br>
+Expected: Instances of MultiScatter are dropped on plane area.
+All instances' orientation (rotation) are rotated randomly on all axes.
+</td>
+<td>
+All instances' orientation (rotation) are rotated on the z-axis at any degree.
+</td>
+<td>
+Passed
+</td>
+</tr>
+
+
+
 </table>
 
 
