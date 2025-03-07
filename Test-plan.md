@@ -420,6 +420,75 @@ Passed
 
 
 
+<tr>
+<td>8</td>
+<td><b>PMFlat Random unproportional scale - x-axis</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem</li>
+<li> PMFlat (Percentage = 100), Random scale type: Unproportional, Min unproportional scale x-axis = 0.5, Max unproportional scale x-axis = 5.0</li>
+</ul>
+Test: Generate<br><br>
+Expected: Instances of MultiScatter are dropped on plane area.
+All instances are scaled unproportionally only at x-axis at a minimum of 0.5 and a maximum of 5.0.
+</td>
+<td>
+Instances of MultiScatter are dropped on plane area.
+All instances are scaled unproportionally only at x-axis at a minimum of 0.5 and a maximum of 5.0.
+</td>
+<td>
+Passed
+</td>
+</tr>
+
+
+<tr>
+<td>9</td>
+<td><b>PMFlat Random unproportional scale - y-axis</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem</li>
+<li> PMFlat (Percentage = 100), Random scale type: Unproportional, Min unproportional scale y-axis = 0.5, Max unproportional scale y-axis = 5.0</li>
+</ul>
+Test: Generate<br><br>
+Expected: Instances of MultiScatter are dropped on plane area.
+All instances are scaled unproportionally only at y-axis at a minimum of 0.5 and a maximum of 5.0.
+</td>
+<td>
+Instances of MultiScatter are dropped on plane area.
+All instances are scaled unproportionally only at y-axis at a minimum of 0.5 and a maximum of 5.0.
+</td>
+<td>
+Passed
+</td>
+</tr>
+
+
+
+<tr>
+<td>10</td>
+<td><b>PMFlat Random unproportional scale - z-axis</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem</li>
+<li> PMFlat (Percentage = 100), Random scale type: Unproportional, Min unproportional scale z-axis = 0.5, Max unproportional scale z-axis = 5.0</li>
+</ul>
+Test: Generate<br><br>
+Expected: Instances of MultiScatter are dropped on plane area.
+All instances are scaled unproportionally only at z-axis at a minimum of 0.5 and a maximum of 5.0.
+</td>
+<td>
+Instances of MultiScatter are dropped on plane area.
+All instances are scaled unproportionally only at z-axis at a minimum of 0.5 and a maximum of 5.0.
+</td>
+<td>
+Passed
+</td>
+</tr>
+
 
 </table>
 
