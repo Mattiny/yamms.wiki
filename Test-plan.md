@@ -527,6 +527,36 @@ Passed
 
 
 
+## PMFloating Details
+
+<table>
+<tr>
+<th>Test step</th>
+<th>Discription</th>
+<th>Result</th>
+<th>Status</th>
+</tr>
 
 
+<tr>
+<td>1</td>
+<td><b>PMFloating Min-Max Height</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem</li>
+<li> PMFloating (Percentage = 100), Min-Max Height = 50</li>
+</ul>
+Test: Generate<br><br>
+Expected: Instances of MultiScatter are dropped inside the polygon area, floating in space, up to 50 units above and underneath the MultiScatter polygon plane.
+</td>
+<td>
+Instances of MultiScatter are dropped inside the polygon area, floating in space, up to 50 units above and underneath the MultiScatter polygon plane.
+</td>
+<td>
+Passed
+</td>
+</tr>
 
+</table>
+Other Details of PMFloating dont need to be tested. Rotation and scale are part of the abstract class "PlacmentMode" which already have been tested in the PMFlat tests.
