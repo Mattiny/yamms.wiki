@@ -14,8 +14,13 @@
 <tr>
 <td>1</td>
 <td><b>Basic PMDropOnCollider</b><br>
-Setup: 1 MultiScatter, Amount = 5000, 1 MultiScatterItem + PMDropOnCollider, 1 Collision Object<br>
-Test: Generate<br>
+Setup: 
+<ul>
+<li>1 MultiScatter, Amount = 5000, </li>
+<li>1 MultiScatterItem + PMDropOnCollider, </li>
+<li>1 Collision Object</li>
+</ul>
+Test: Generate<br><br>
 Expected: Instances are dropped on collider in the whole area of the polygon.
 </td>
 <td>
@@ -29,8 +34,12 @@ Passed
 <tr>
 <td>2</td>
 <td><b>Basic PMDFlat</b><br>
-Setup: 1 MultiScatter, Amount = 5000, 1 MultiScatterItem + PMFlat<br>
-Test: Generate<br>
+Setup:
+<ul>
+<li> 1 MultiScatter, Amount = 5000, </li>
+<li>1 MultiScatterItem + PMFlat</li>
+</ul>
+Test: Generate<br><br>
 Expected: Instances are dropped on a plane in the whole area of the polygon.
 </td>
 <td>
@@ -44,8 +53,12 @@ Passed
 <tr>
 <td>3</td>
 <td><b>Basic PMDFloating</b><br>
-Setup: 1 MultiScatter, Amount = 5000, 1 MultiScatterItem + PMFloating, min max height = 50<br>
-Test: Generate<br>
+Setup: 
+<ul>
+<li>1 MultiScatter, Amount = 5000, </li>
+<li>1 MultiScatterItem + PMFloating, min max height = 50</li>
+</ul>
+Test: Generate<br><br>
 Expected: Instances are floating in the whole area of the polygon.
 </td>
 <td>
@@ -59,8 +72,12 @@ Passed
 <tr>
 <td>4</td>
 <td><b>Basic PMPolygon</b><br>
-Setup: 1 MultiScatter, Amount = 5000, 1 MultiScatterItem + PMPolygon<br>
-Test: Generate<br>
+Setup:
+<ul>
+<li>1 MultiScatter, Amount = 5000, </li>
+<li>1 MultiScatterItem + PMPolygon</li>
+</ul>
+Test: Generate<br><br>
 Expected: Instances all along the polygon.
 </td>
 <td>
@@ -75,8 +92,13 @@ Passed
 <tr>
 <td>5</td>
 <td><b>Basic PMPolygonOnCollider</b><br>
-Setup: 1 MultiScatter, Amount = 5000, 1 MultiScatterItem + PMPolygonOnCollider, 1 Collision Object<br>
-Test: Generate<br>
+Setup: 
+<ul>
+<li>1 MultiScatter, Amount = 5000, </li>
+<li>1 MultiScatterItem + PMPolygonOnCollider, </li>
+<li>1 Collision Object</li>
+</ul>
+Test: Generate<br><br>
 Expected: Instances all dropped along the polygon on the collision object.
 </td>
 <td>
@@ -104,8 +126,14 @@ Passed
 <tr>
 <td>1</td>
 <td><b>2 MultiScatterItems, different percentage</b><br>
-Setup: 1 MultiScatter, Amount = 5000, a) 1 MultiScatterItem + PMDropOnCollider (Percentage = 98), b) 1 MultiScatterItem + PMDropOnCollider (Percentage = 2), 1 Collision Object<br>
-Test: Generate<br>
+Setup:
+<ul> 
+<li> 1 MultiScatter, Amount = 5000</li>
+<li>  MultiScatterItem a + PMDropOnCollider (Percentage = 98)</li>
+<li>  1 MultiScatterItem b + PMDropOnCollider (Percentage = 2) </li>
+<li>  1 Collision Object</li>
+</ul>
+Test: Generate<br><br>
 Expected: Instances are dropped on collider in the whole area of the polygon. 98% of instances are MultiScatterItem a, 2% of instances are MultiScatterItem b.
 </td>
 <td>
@@ -120,8 +148,14 @@ Passed
 <tr>
 <td>2</td>
 <td><b>2 MultiScatterItems, different placement modes</b><br>
-Setup: 1 MultiScatter, Amount = 5000, a) 1 MultiScatterItem + PMDropOnCollider (Percentage = 50), b) 1 MultiScatterItem + PMFlat (Percentage = 80), 1 Collision Object<br>
-Test: Generate<br>
+Setup:
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem a + PMDropOnCollider (Percentage = 50),</li>
+<li> 1 MultiScatterItem b + PMFlat (Percentage = 50), </li>
+<li> 1 Collision Object</li>
+</ul>
+Test: Generate<br><br>
 Expected: Instances of MultiScatterItem a are dropped on collider in the whole area of the polygon with an amount of 50%. 
 Instances of MultiScatterItem b are dropped on a plane are in the whole area of the polygon with an amount of 50%.
 </td>
@@ -137,6 +171,51 @@ Passed
 
 
 </table>
+
+
+
+## Exclude areas
+
+<table>
+<tr>
+<th>Test step</th>
+<th>Discription</th>
+<th>Result</th>
+<th>Status</th>
+</tr>
+
+
+<tr>
+<td>1</td>
+<td><b>2 MultiScatterItems, 1 default exclude area</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem a + PMDropOnCollider (Percentage = 50),</li>
+<li> 1 MultiScatterItem b + PMFlat (Percentage = 50), </li>
+<li> 1 Collision Object</li>
+<li> 1 Exclude area (child of MultiScatter), Polygon area intersecting with MultiScatter polygon area
+</ul>
+Test: Generate<br><br>
+Expected: Instances of MultiScatter a are dropped on collider with an amount of 50%. 
+Instances of MultiScatter b are dropped on a plane area with an amount of 50%. 
+All instances (a and b) are located inside the MultiScatter polygon area, but NOT inside the exclude area.
+</td>
+<td>
+Instances of MultiScatter a are dropped on collider with an amount of 50%. 
+Instances of MultiScatter b are dropped on a plane area with an amount of 50%. 
+All instances (a and b) are located inside the MultiScatter polygon area, but NOT inside the exclude area.
+</td>
+<td>
+Passed
+</td>
+</tr>
+
+</table>
+
+
+
+
 
 
 
