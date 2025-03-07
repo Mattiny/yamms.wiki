@@ -585,7 +585,7 @@ Setup:
 <li> 1 Collision object</li>
 <li> PMDropOnCollider (Percentage = 100), assigned density map with black, white and gray areas. </li>
 </ul>
-Test: Scale, rotate (on y-axis) and position the PMDropOnColider so that the density map fills the whole area of the MultiScatter polygon plane. Generate.<br><br><br><br>
+Test: Scale, rotate (on y-axis) and position the PMDropOnColider so that the density map fills the whole area of the MultiScatter polygon plane. Generate.<br><br>
 Expected: Density map is projected onto the scene (when PMDropOnCollider has been scaled up and is large enough to reach objects in the scene). Instances of MultiScatter are dropped on plane area.
 <ul>
 <li> Areas colored white show full density.</li>
@@ -607,6 +607,29 @@ Passed
 </td>
 </tr>
 
+
+
+<tr>
+<td>2</td>
+<td><b>PMDropOnCollider Collision Mask</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem</li>
+<li> 1 Collision object set to collision mask 2</li>
+<li> PMDropOnCollider (Percentage = 100), collision mask set to 2 </li>
+</ul>
+Test: Generate.<br><br>
+Expected: Instances of MultiScatter are dropped on collision object with collision mask 2.
+</td>
+<td>
+Instances of MultiScatter are dropped on collision object with collision mask 2.
+</td>
+<td>
+Passed
+</td>
+</tr>
+
 </table>
-Other Details of PMFloating dont need to be tested. Rotation and scale are part of the abstract class "PlacmentMode" which already have been tested in the PMFlat tests.
+Other Details of PMDropOnCollider dont need to be tested. Rotation and scale are part of the abstract class "PlacmentMode" which already have been tested in the PMFlat tests.
 
