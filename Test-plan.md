@@ -271,6 +271,7 @@ Expected: Instances of MultiScatter are dropped on plane area.
 All instances' orientation (rotation) are exactly the same.
 </td>
 <td>
+Instances of MultiScatter are dropped on plane area.
 All instances' orientation (rotation) are exactly the same.
 </td>
 <td>
@@ -295,6 +296,7 @@ Expected: Instances of MultiScatter are dropped on plane area.
 All instances' orientation (rotation) are rotated on the y-axis only between 0 and 45 degrees.
 </td>
 <td>
+Instances of MultiScatter are dropped on plane area.
 All instances' orientation (rotation) are rotated on the y-axis only between 0 and 45 degrees.
 </td>
 <td>
@@ -316,6 +318,7 @@ Expected: Instances of MultiScatter are dropped on plane area.
 All instances' orientation (rotation) are rotated on the y-axis at any degree.
 </td>
 <td>
+Instances of MultiScatter are dropped on plane area.
 All instances' orientation (rotation) are rotated on the y-axis at any degree.
 </td>
 <td>
@@ -337,6 +340,7 @@ Expected: Instances of MultiScatter are dropped on plane area.
 All instances' orientation (rotation) are rotated on the x-axis at any degree.
 </td>
 <td>
+Instances of MultiScatter are dropped on plane area.
 All instances' orientation (rotation) are rotated on the x-axis at any degree.
 </td>
 <td>
@@ -359,6 +363,7 @@ Expected: Instances of MultiScatter are dropped on plane area.
 All instances' orientation (rotation) are rotated on the z-axis at any degree.
 </td>
 <td>
+Instances of MultiScatter are dropped on plane area.
 All instances' orientation (rotation) are rotated on the z-axis at any degree.
 </td>
 <td>
@@ -380,7 +385,8 @@ Expected: Instances of MultiScatter are dropped on plane area.
 All instances' orientation (rotation) are rotated randomly on all axes.
 </td>
 <td>
-All instances' orientation (rotation) are rotated on the z-axis at any degree.
+Instances of MultiScatter are dropped on plane area.
+All instances' orientation (rotation) are rotated randomly on all axes.
 </td>
 <td>
 Passed
