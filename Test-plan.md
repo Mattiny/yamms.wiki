@@ -499,7 +499,7 @@ Setup:
 <li> 1 MultiScatterItem</li>
 <li> PMFlat (Percentage = 100), assigned density map with black, white and gray areas.</li>
 </ul>
-Test: Scale and rotate (on y-axis) the PMFlat so that the density map fills the whole area of the MultiScatter polygon plane. Generate.<br><br>
+Test: Scale, rotate (on y-axis) and position the PMFlat so that the density map fills the whole area of the MultiScatter polygon plane. Generate.<br><br>
 Expected: Instances of MultiScatter are dropped on plane area.
 <ul>
 <li> Areas colored white show full density.</li>
@@ -560,3 +560,53 @@ Passed
 
 </table>
 Other Details of PMFloating dont need to be tested. Rotation and scale are part of the abstract class "PlacmentMode" which already have been tested in the PMFlat tests.
+
+
+
+
+## PMDropOnCollider Details
+
+<table>
+<tr>
+<th>Test step</th>
+<th>Discription</th>
+<th>Result</th>
+<th>Status</th>
+</tr>
+
+
+<tr>
+<td>1</td>
+<td><b>PMDropOnCollider Density Map</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem</li>
+<li> 1 Collision object</li>
+<li> PMDropOnCollider (Percentage = 100), assigned density map with black, white and gray areas. </li>
+</ul>
+Test: Scale, rotate (on y-axis) and position the PMDropOnColider so that the density map fills the whole area of the MultiScatter polygon plane. Generate.<br><br><br><br>
+Expected: Density map is projected onto the scene (when PMDropOnCollider has been scaled up and is large enough to reach objects in the scene). Instances of MultiScatter are dropped on plane area.
+<ul>
+<li> Areas colored white show full density.</li>
+<li> Areas colored black show no instances.</li>
+<li> Areas colored gray show only a light density (only few instances)</li>
+<li> Density matches the density map although the density map has been scaled and rotated.
+</ul>
+</td>
+<td>
+Density map is projected onto the scene (when PMDropOnCollider has been scaled up and is large enough to reach objects in the scene). Instances of MultiScatter are dropped on plane area.
+<ul>
+<li> Areas colored white show full density.</li>
+<li> Areas colored black show no instances.</li>
+<li> Areas colored gray show only a light density (only few instances)</li>
+<li> Density matches the density map although the density map has been scaled and rotated.
+</ul></td>
+<td>
+Passed
+</td>
+</tr>
+
+</table>
+Other Details of PMFloating dont need to be tested. Rotation and scale are part of the abstract class "PlacmentMode" which already have been tested in the PMFlat tests.
+
