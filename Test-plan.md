@@ -347,9 +347,8 @@ All instances' orientation (rotation) are rotated on the x-axis at any degree.
 Passed
 </td>
 </tr>
+
 <tr>
-
-
 <td>5</td>
 <td><b>PMFlat Random rotation - z-axis: full rotation</b><br>
 Setup: 
@@ -371,7 +370,7 @@ Passed
 </td>
 </tr>
 
-
+<tr>
 <td>6</td>
 <td><b>PMFlat Random rotation - full rotation</b><br>
 Setup: 
@@ -392,6 +391,33 @@ All instances' orientation (rotation) are rotated randomly on all axes.
 Passed
 </td>
 </tr>
+
+
+
+
+
+<tr>
+<td>7</td>
+<td><b>PMFlat Random proportional scale</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem</li>
+<li> PMFlat (Percentage = 100), Random scale type: Proportional, Min proportional scale = 0.5, Max proportional scale = 1.5</li>
+</ul>
+Test: Generate<br><br>
+Expected: Instances of MultiScatter are dropped on plane area.
+All instances are scaled proportionally at a minimum of 0.5 and a maximum of 1.5.
+</td>
+<td>
+Instances of MultiScatter are dropped on plane area.
+All instances are scaled proportionally at a minimum of 0.5 and a maximum of 1.5.
+</td>
+<td>
+Passed
+</td>
+</tr>
+
 
 
 
