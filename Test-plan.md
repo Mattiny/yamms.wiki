@@ -1,4 +1,6 @@
-V1.2.0
+# V1.2.0
+
+## Basic instances
 
 <table>
 <tr>
@@ -7,6 +9,7 @@ V1.2.0
 <th>Result</th>
 <th>Status</th>
 </tr>
+
 
 <tr>
 <td>1</td>
@@ -85,3 +88,35 @@ Passed
 </tr>
 
 </table>
+
+
+## Multiple MultiScatterItems
+
+<table>
+<tr>
+<th>Test step</th>
+<th>Discription</th>
+<th>Result</th>
+<th>Status</th>
+</tr>
+
+
+<tr>
+<td>1</td>
+<td>2 MultiScatterItems, different percentage<br>
+Setup: 1 MultiScatter, Amount = 5000, a) 1 MultiScatterItem + PMDropOnCollider (Percentage = 98), b) 1 MultiScatterItem + PMDropOnCollider (Percentage = 2), 1 Collision Object<br>
+Test: Generate<br>
+Expected: Instances are dropped on collider in the whole area of the polygon. 98% of instances are MultiScatterItem a, 2% of instances are MultiScatterItem b.
+</td>
+<td>
+Instances are dropped on collider in the whole area of the polygon. 98% of instances are MultiScatterItem a, 2% of instances are MultiScatterItem b.
+</td>
+<td>
+Passed
+</td>
+</tr>
+
+</table>
+
+
+
