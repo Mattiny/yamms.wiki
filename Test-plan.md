@@ -129,15 +129,15 @@ Passed
 Setup:
 <ul> 
 <li> 1 MultiScatter, Amount = 5000</li>
-<li>  MultiScatterItem a + PMDropOnCollider (Percentage = 98)</li>
-<li>  1 MultiScatterItem b + PMDropOnCollider (Percentage = 2) </li>
+<li>  MultiScatterItem (a) + PMDropOnCollider (Percentage = 98)</li>
+<li>  1 MultiScatterItem (b) + PMDropOnCollider (Percentage = 2) </li>
 <li>  1 Collision Object</li>
 </ul>
 Test: Generate<br><br>
-Expected: Instances are dropped on collider in the whole area of the polygon. 98% of instances are MultiScatterItem a, 2% of instances are MultiScatterItem b.
+Expected: Instances are dropped on collider in the whole area of the polygon. 98% of instances are MultiScatterItem (a), 2% of instances are MultiScatterItem (b).
 </td>
 <td>
-Instances are dropped on collider in the whole area of the polygon. 98% of instances are MultiScatterItem a, 2% of instances are MultiScatterItem b.
+Instances are dropped on collider in the whole area of the polygon. 98% of instances are MultiScatterItem (a), 2% of instances are MultiScatterItem (b).
 </td>
 <td>
 Passed
@@ -151,17 +151,17 @@ Passed
 Setup:
 <ul> 
 <li> 1 MultiScatter, Amount = 5000 </li>
-<li> 1 MultiScatterItem a + PMDropOnCollider (Percentage = 50),</li>
-<li> 1 MultiScatterItem b + PMFlat (Percentage = 50), </li>
+<li> 1 MultiScatterItem (a) + PMDropOnCollider (Percentage = 50),</li>
+<li> 1 MultiScatterItem (b) + PMFlat (Percentage = 50), </li>
 <li> 1 Collision Object</li>
 </ul>
 Test: Generate<br><br>
 Expected: Instances of MultiScatterItem a are dropped on collider in the whole area of the polygon with an amount of 50%. 
-Instances of MultiScatterItem b are dropped on a plane are in the whole area of the polygon with an amount of 50%.
+Instances of MultiScatterItem (b) are dropped on a plane are in the whole area of the polygon with an amount of 50%.
 </td>
 <td>
-Instances of MultiScatterItem a are dropped on collider in the whole area of the polygon with an amount of 50%. 
-Instances of MultiScatterItem b are dropped on a plane are in the whole area of the polygon with an amount of 50%.
+Instances of MultiScatterItem (a) are dropped on collider in the whole area of the polygon with an amount of 50%. 
+Instances of MultiScatterItem (b) are dropped on a plane are in the whole area of the polygon with an amount of 50%.
 </td>
 <td>
 Passed
@@ -191,20 +191,52 @@ Passed
 Setup: 
 <ul> 
 <li> 1 MultiScatter, Amount = 5000 </li>
-<li> 1 MultiScatterItem a + PMDropOnCollider (Percentage = 50),</li>
-<li> 1 MultiScatterItem b + PMFlat (Percentage = 50), </li>
+<li> 1 MultiScatterItem (a) + PMDropOnCollider (Percentage = 50),</li>
+<li> 1 MultiScatterItem (b) + PMFlat (Percentage = 50), </li>
 <li> 1 Collision Object</li>
 <li> 1 Exclude area (child of MultiScatter), Polygon area intersecting with MultiScatter polygon area
 </ul>
 Test: Generate<br><br>
-Expected: Instances of MultiScatter a are dropped on collider with an amount of 50%. 
-Instances of MultiScatter b are dropped on a plane area with an amount of 50%. 
+Expected: Instances of MultiScatter (a) are dropped on collider with an amount of 50%. 
+Instances of MultiScatter (b) are dropped on a plane area with an amount of 50%. 
 All instances (a and b) are located inside the MultiScatter polygon area, but NOT inside the exclude area.
 </td>
 <td>
-Instances of MultiScatter a are dropped on collider with an amount of 50%. 
-Instances of MultiScatter b are dropped on a plane area with an amount of 50%. 
+Instances of MultiScatter (a) are dropped on collider with an amount of 50%. 
+Instances of MultiScatter (b) are dropped on a plane area with an amount of 50%. 
 All instances (a and b) are located inside the MultiScatter polygon area, but NOT inside the exclude area.
+</td>
+<td>
+Passed
+</td>
+</tr>
+
+
+
+
+<tr>
+<td>2</td>
+<td><b>2 MultiScatterItems, 2 Exclude areas, 1 MultiScatterItem uses 1 specific exclude area</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem (a) + PMDropOnCollider (Percentage = 50),</li>
+<li> 1 MultiScatterItem (b) + PMFlat (Percentage = 50), assigned MultiScatterExclude (d) </li>
+<li> 1 Collision Object</li>
+<li> 1 MultiscatterExclude (c) (child of MultiScatter), Polygon area intersecting with MultiScatter polygon area</li>
+<li> 1 MultiScatterExclude (d) (child of MultiScatter), Polygon area intersecting with MultiScatter polygin area</li>
+</ul>
+Test: Generate<br><br>
+Expected: Instances of MultiScatter a are dropped on collider with an amount of 50%. 
+Instances of MultiScatter b are dropped on a plane area with an amount of 50%. 
+All instances (a) are located inside the MultiScatter polygon area, but NOT inside both exclude areas.
+All instances (b) are located inside the MultiScatter polygon area, but NOT inside exclude area (d) but there are instances in exclude area (c).
+</td>
+<td>
+Instances of MultiScatter (a) are dropped on collider with an amount of 50%. 
+Instances of MultiScatter (b) are dropped on a plane area with an amount of 50%. 
+All instances (a) are located inside the MultiScatter polygon area, but NOT inside both exclude areas.
+All instances (b) are located inside the MultiScatter polygon area, but NOT inside exclude area (d) but there are instances in exclude area (c).
 </td>
 <td>
 Passed
