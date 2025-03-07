@@ -246,6 +246,87 @@ Passed
 </table>
 
 
+## PMFlat Details
+
+<table>
+<tr>
+<th>Test step</th>
+<th>Discription</th>
+<th>Result</th>
+<th>Status</th>
+</tr>
+
+
+<tr>
+<td>1</td>
+<td><b>PMFlat Random rotation - off</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem</li>
+<li> PMFlat (Percentage = 100), Random rotation: disabled</li>
+</ul>
+Test: Generate<br><br>
+Expected: Instances of MultiScatter are dropped on plane area.
+All instances' orientation (rotation) are exactly the same.
+</td>
+<td>
+All instances' orientation (rotation) are exactly the same.
+</td>
+<td>
+Passed
+</td>
+</tr>
+
+
+
+
+<tr>
+<td>2</td>
+<td><b>PMFlat Random rotation - max rotation y-axis</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem</li>
+<li> PMFlat (Percentage = 100), Random rotation: max rotation y-axis = 45</li>
+</ul>
+Test: Generate<br><br>
+Expected: Instances of MultiScatter are dropped on plane area.
+All instances' orientation (rotation) are rotated on the y-axis only between 0 and 45 degrees.
+</td>
+<td>
+All instances' orientation (rotation) are rotated on the y-axis only between 0 and 45 degrees.
+</td>
+<td>
+Passed
+</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td><b>PMFlat Random rotation - y-axis: full rotation</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 5000 </li>
+<li> 1 MultiScatterItem</li>
+<li> PMFlat (Percentage = 100), Random rotation: max rotation y-axis = 180, min rotation y-axis = -180</li>
+</ul>
+Test: Generate<br><br>
+Expected: Instances of MultiScatter are dropped on plane area.
+All instances' orientation (rotation) are rotated on the y-axis at any degree.
+</td>
+<td>
+All instances' orientation (rotation) are rotated on the y-axis at any degree.
+</td>
+<td>
+Passed
+</td>
+</tr>
+
+</table>
+
+
+
 
 
 
