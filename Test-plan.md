@@ -805,34 +805,41 @@ Other Details of PMPolygonOnCollider dont need to be tested. Rotation and scale 
 <td><b>Additional scene</b><br>
 Setup: 
 <ul> 
-<li> 1 MultiScatter, Amount = 1000 </li>
-<li> 1 MultiScatterItem (Percentage=98)</li>
-<ul>
-<li>PMDropOnCollider</li>
-</ul>
 <li>A node (Node3D) has been added to the scene tree as target node.</li>
-<li> 1 MultiScatterItem (Percentage=2)</li>
-<li>Additional scene enabled</li>
-<li>Additional scene: mesh and material assigned to MultiScatterItem</li>
+<li> 1 MultiScatter, Amount = 1000 </li>
+<li> 1 MultiScatterItem (a) (Percentage=98)</li>
 <ul>
 <li>PMDropOnCollider</li>
-
 </ul>
-<li> 1 Collision object
+
+<li> 1 MultiScatterItem (b) (Percentage=2, Random rotation on y-axis at max 90 degrees)</li>
+<ul>
+<li>Additional scene enabled</li>
+<li>Additional scene: scene is assigned to MultiScatterItem</li>
+<li>PMDropOnCollider</li>
+</ul>
+
+<li> 1 Collision object</li>
 </ul>
 Test: Generate.<br><br>
 Expected: 
 <ul>
-<li> Instances are located exactly underneath the MultiScatter polygon on the collision object.</li>
-<li> Distances between instances are the same for all instances.</li>
-<li> Instances orientation is aligned to the MultiScatter polygon.</li>
+<li> All instances are generated within the MultiScatter polygon area, dropped onto the collision object.</li>
+<li> 98% of instances are of MultiScatterItem (a).</li>
+<li> 2% of instances are of MultiScatterItem (b).</li>
+<li> MultiScatterItem (b) are rotated on y-axis up to 90 degrees.</li>
+<li> Additional scene has been added 20 times (2% of 1000) to the target node in the scene tree.</li>
+<li> Each additional scene is at the same position and rotated the same way as each instance of MultiScatterItem (b).</li>
 </ul>
 </td>
 <td>
 <ul>
-<li> Instances are located exactly underneath the MultiScatter polygon on the collision object.</li>
-<li> Distances between instances are the same for all instances.</li>
-<li> Instances orientation is aligned to the MultiScatter polygon.</li>
+<li> All instances are generated within the MultiScatter polygon area, dropped onto the collision object.</li>
+<li> 98% of instances are of MultiScatterItem (a).</li>
+<li> 2% of instances are of MultiScatterItem (b).</li>
+<li> MultiScatterItem (b) are rotated on y-axis up to 90 degrees.</li>
+<li> Additional scene has been added 20 times (2% of 1000) to the target node in the scene tree.</li>
+<li> Each additional scene is at the same position and rotated the same way as each instance of MultiScatterItem (b).</li>
 </ul>
 </td>
 <td>
