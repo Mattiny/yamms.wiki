@@ -786,3 +786,59 @@ Passed
 Other Details of PMPolygonOnCollider dont need to be tested. Rotation and scale are part of the abstract class "PlacmentMode" which already have been tested in the PMFlat tests and polygon placement is tested in PMPolygon.
 
 
+
+
+
+## Additional scene
+
+<table>
+<tr>
+<th>Test step</th>
+<th>Discription</th>
+<th>Result</th>
+<th>Status</th>
+</tr>
+
+
+<tr>
+<td>1</td>
+<td><b>Additional scene</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 1000 </li>
+<li> 1 MultiScatterItem (Percentage=98)</li>
+<ul>
+<li>PMDropOnCollider</li>
+</ul>
+<li>A node (Node3D) has been added to the scene tree as target node.</li>
+<li> 1 MultiScatterItem (Percentage=2)</li>
+<li>Additional scene enabled</li>
+<li>Additional scene: mesh and material assigned to MultiScatterItem</li>
+<ul>
+<li>PMDropOnCollider</li>
+
+</ul>
+<li> 1 Collision object
+</ul>
+Test: Generate.<br><br>
+Expected: 
+<ul>
+<li> Instances are located exactly underneath the MultiScatter polygon on the collision object.</li>
+<li> Distances between instances are the same for all instances.</li>
+<li> Instances orientation is aligned to the MultiScatter polygon.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li> Instances are located exactly underneath the MultiScatter polygon on the collision object.</li>
+<li> Distances between instances are the same for all instances.</li>
+<li> Instances orientation is aligned to the MultiScatter polygon.</li>
+</ul>
+</td>
+<td>
+Passed
+</td>
+</tr>
+
+</table>
+
