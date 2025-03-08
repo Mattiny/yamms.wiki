@@ -633,3 +633,113 @@ Passed
 </table>
 Other Details of PMDropOnCollider dont need to be tested. Rotation and scale are part of the abstract class "PlacmentMode" which already have been tested in the PMFlat tests.
 
+
+
+
+## PMPolygon Details
+
+<table>
+<tr>
+<th>Test step</th>
+<th>Discription</th>
+<th>Result</th>
+<th>Status</th>
+</tr>
+
+
+<tr>
+<td>1</td>
+<td><b>PMPolygon - Random steps off, thickness 0</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 1000 </li>
+<li> 1 MultiScatterItem</li>
+<li> PMPolygon (Percentage = 100), Random steps: off, thickness: 0, no random rotation and scale </li>
+</ul>
+Test: Generate.<br><br>
+Expected: 
+<ul>
+<li> Instances are located exactly on the MultiScatter polygon.</li>
+<li> Distances between instances are the same for all instances.</li>
+<li> Instances orientation is aligned to the MultiScatter polygon.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li> Instances are located exactly on the MultiScatter polygon.</li>
+<li> Distances between instances are the same for all instances.</li>
+<li> Instances orientation is aligned to the MultiScatter polygon.</li>
+</ul>
+</td>
+<td>
+Passed
+</td>
+</tr>
+
+
+
+<tr>
+<td>2</td>
+<td><b>PMPolygon - Random steps on, thickness 0</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 1000 </li>
+<li> 1 MultiScatterItem</li>
+<li> PMPolygon (Percentage = 100), Random steps: on, thickness: 0, no random rotation and scale </li>
+</ul>
+Test: Generate.<br><br>
+Expected: 
+<ul>
+<li> Instances are located exactly on the MultiScatter polygon.</li>
+<li> Distances between instances are random.</li>
+<li> Instances orientation is aligned to the MultiScatter polygon.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li> Instances are located exactly on the MultiScatter polygon.</li>
+<li> Distances between instances are random.</li>
+<li> Instances orientation is aligned to the MultiScatter polygon.</li>
+</ul>
+</td>
+<td>
+Passed
+</td>
+</tr>
+
+
+
+<tr>
+<td>3</td>
+<td><b>PMPolygon - Random steps off, thickness 0.5</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 1000 </li>
+<li> 1 MultiScatterItem</li>
+<li> PMPolygon (Percentage = 100), Random steps: off, thickness: 0.5, no random rotation and scale </li>
+</ul>
+Test: Generate.<br><br>
+Expected: 
+<ul>
+<li> Instances are located up to 0.5 units left and right sideways to the multiscatter polygon.</li>
+<li> Distances between instances are the same for all instances.</li>
+<li> Instances orientation is aligned to the MultiScatter polygon.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li> Instances are located up to 0.5 units left and right sideways to the multiscatter polygon.</li>
+<li> Distances between instances are the same for all instances.</li>
+<li> Instances orientation is aligned to the MultiScatter polygon.</li>
+</ul>
+</td>
+<td>
+Passed
+</td>
+</tr>
+
+
+</table>
+Other Details of PMPolygon dont need to be tested. Rotation and scale are part of the abstract class "PlacmentMode" which already have been tested in the PMFlat tests.
+
+
