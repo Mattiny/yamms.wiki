@@ -737,9 +737,52 @@ Expected:
 Passed
 </td>
 </tr>
+<table>
 
+
+
+## PMPolygonOnCollider Details
+
+<table>
+<tr>
+<th>Test step</th>
+<th>Discription</th>
+<th>Result</th>
+<th>Status</th>
+</tr>
+
+
+<tr>
+<td>1</td>
+<td><b>PMPolygonOnCollider</b><br>
+Setup: 
+<ul> 
+<li> 1 MultiScatter, Amount = 1000 </li>
+<li> 1 MultiScatterItem</li>
+<li> 1 Collision object
+<li> PMPolygonOnCollider (Percentage = 100), Random steps: off, thickness: 0, no random rotation and scale </li>
+</ul>
+Test: Generate.<br><br>
+Expected: 
+<ul>
+<li> Instances are located exactly underneath the MultiScatter polygon on the collision object.</li>
+<li> Distances between instances are the same for all instances.</li>
+<li> Instances orientation is aligned to the MultiScatter polygon.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li> Instances are located exactly underneath the MultiScatter polygon on the collision object.</li>
+<li> Distances between instances are the same for all instances.</li>
+<li> Instances orientation is aligned to the MultiScatter polygon.</li>
+</ul>
+</td>
+<td>
+Passed
+</td>
+</tr>
 
 </table>
-Other Details of PMPolygon dont need to be tested. Rotation and scale are part of the abstract class "PlacmentMode" which already have been tested in the PMFlat tests.
+Other Details of PMPolygonOnCollider dont need to be tested. Rotation and scale are part of the abstract class "PlacmentMode" which already have been tested in the PMFlat tests and polygon placement is tested in PMPolygon.
 
 
